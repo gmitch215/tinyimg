@@ -8,7 +8,7 @@
         "@cloudflare/vitest-pool-workers": "^0.23.0",
         "@cloudflare/workers-types": "^5.20260910.1",
         "@jsquash/jpeg": "^1.6.0",
-        "@jsquash/png": "^3.1.1",
+        "@jsquash/png": "^4.0.0",
         "@jsquash/webp": "^1.5.0",
         "@types/bun": "latest",
         "@types/node": "^26.5.1",
@@ -181,7 +181,7 @@
 
     "@jsquash/jpeg": ["@jsquash/jpeg@1.6.0", "", {}, "sha512-zwN46Awh1VM6gXlIcALwb5WzqK5H2e6+Awcs1QP8AvS8ohsK/sbE4esvmH4jhlhW7+CgiUUww66vg0aTnlSIMA=="],
 
-    "@jsquash/png": ["@jsquash/png@3.1.1", "", {}, "sha512-C10pc+0H6j0h8fENOfnGOvkXCmvpSQTDGlfGd0sHphZhPSGTyLjIrHba0FaZZdsKqA/wlmhYicUHb92vfZphaw=="],
+    "@jsquash/png": ["@jsquash/png@4.0.1", "", {}, "sha512-IXLu1Sxg4Xa4zxCVCpfjaiGGDjYDofUcM1iHF2wTg8RsMyYgNCO9rDRQoc0Pte+F1ZbhcgBEVnw3QfxuF3ErSw=="],
 
     "@jsquash/webp": ["@jsquash/webp@1.5.0", "", { "dependencies": { "wasm-feature-detect": "^1.2.11" } }, "sha512-KggLoj2MnRSfIqTeKe1EmbljTX2vuV7mh79k89PCL1pyqiDULcPM1L47twxXt0hkb68F70bXiL31MxsuoZtKFw=="],
 
